@@ -361,3 +361,8 @@ export const useStore = create<Store>((set) => ({
 3. **遵循 Next.js App Router 规范**，正确区分服务端/客户端组件
 4. **使用 TypeScript** 进行类型安全开发
 5. **使用 `@/` 路径别名** 导入模块（已配置）
+
+## Git 练习记录
+
+- 代码修改后先用 `git status` 查看状态，再用 `git diff` 检查差异。
+- 确认无误后执行 `git add`、`git commit`，最后用 `git push` 上传到 GitHub。
